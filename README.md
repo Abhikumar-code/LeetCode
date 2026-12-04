@@ -35,6 +35,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Abhikumar-code/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Abhikumar-code/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Abhikumar-code/LeetCode/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abhikumar-code/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -245,6 +246,7 @@
 |  |
 | ------- |
 | [0633-sum-of-square-numbers](https://github.com/Abhikumar-code/LeetCode/tree/master/0633-sum-of-square-numbers) |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abhikumar-code/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Simulation
 |  |
 | ------- |
