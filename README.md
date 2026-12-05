@@ -35,6 +35,7 @@
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Abhikumar-code/LeetCode/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Abhikumar-code/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Abhikumar-code/LeetCode/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhikumar-code/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Abhikumar-code/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
@@ -221,6 +222,7 @@
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Abhikumar-code/LeetCode/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Abhikumar-code/LeetCode/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3170-lexicographically-minimum-string-after-removing-stars](https://github.com/Abhikumar-code/LeetCode/tree/master/3170-lexicographically-minimum-string-after-removing-stars) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhikumar-code/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -251,6 +253,7 @@
 |  |
 | ------- |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/Abhikumar-code/LeetCode/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Abhikumar-code/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Enumeration
 |  |
 | ------- |
